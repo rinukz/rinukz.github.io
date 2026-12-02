@@ -503,7 +503,7 @@ h1, h2, h3, h4, h5, h6 {
 /* Hero Screen Image Container */
 .hero-image-box {
   width: 100%;
-  max-width: 900px;
+  max-width: 1000px;
   margin: 30px auto 60px auto;
   border-radius: 12px;
   border: 1px solid var(--border-color);
